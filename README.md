@@ -52,7 +52,7 @@
 
 ---
 <div align="center">
-### 🍿 MY TECH STACK
+### **MY TECH STACK**
 
 ### **THE MAIN CAST**
 
