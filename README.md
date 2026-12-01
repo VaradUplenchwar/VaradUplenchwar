@@ -14,7 +14,7 @@
 
 **CSE Student** • **Web Developer** • **DSA Learner**
 
-> *A developer in progress — building things, learning relentlessly, and occasionally fighting bugs that were created by me.*
+> *A developer in progress building things, learning relentlessly, and occasionally fighting bugs that were created by me.*
 
 🎓 **Computer Science & Engineering**
 
