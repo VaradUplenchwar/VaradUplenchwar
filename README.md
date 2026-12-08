@@ -177,7 +177,7 @@ Analyze and optimize resumes locally in your browser, with no server uploads.
 
 ### [Stash](https://github.com/VaradUplenchwar/Stash)
 
-A local-first extension for saving webpages, personal texts, and resources.
+A local-first extension acting as second brain - saving webpages, personal texts, and resources.
 
 </div>
 
