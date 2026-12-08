@@ -79,9 +79,9 @@
 
 ---
 </div>
-# 🔥 CURRENTLY WATCHING
 
-### `THE DEVELOPER JOURNEY`
+
+### `MY  DEVELOPER JOURNEY`
 
 <table>
 <tr>
@@ -153,7 +153,7 @@ EPISODE 05  ███████░░░░░░░░░░░░░  Hackat
 
 ---
 
-# 🌐 MY PORTFOLIO
+# 🌐 PORTFOLIO
 
 <div align="center">
 
@@ -196,15 +196,7 @@ A local-first extension for saving webpages, personal texts, and resources.
 
 ---
 
-# 📈 RECENT ACTIVITY
 
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=VaradUplenchwar&bg_color=0d0d0d&color=ffffff&line=E50914&point=ffffff&area=true&hide_border=true"/>
-
-</p>
-
----
 
 # 🎭 THE PERSON BEHIND THE CODE
 
