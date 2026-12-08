@@ -171,6 +171,8 @@ EPISODE 05  ███████░░░░░░░░░░░░░  Hackat
 
 ### [VitaeGrid](https://github.com/VaradUplenchwar/vitaegrid)
 
+try it live : vitaegrid.vercel.app
+
 Analyze and optimize resumes locally in your browser, with no server uploads.
 
 ### [Stash](https://github.com/VaradUplenchwar/Stash)
