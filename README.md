@@ -153,19 +153,31 @@ EPISODE 05  ███████░░░░░░░░░░░░░  Hackat
 
 ---
 
+# 🌐 MY PORTFOLIO
+
+<div align="center">
+
+<a href="https://varaduplenchwar.vercel.app">
+<strong>Visit my portfolio → varaduplenchwar.vercel.app</strong>
+</a>
+
+</div>
+
+---
+
 # 🚀 FEATURED PROJECTS
 
 <div align="center">
 
-### 🎬 **COMING SOON**
+### [VitaeGrid](https://github.com/VaradUplenchwar/vitaegrid)
 
-**Building my project portfolio...**
+Analyze and optimize resumes locally in your browser, with no server uploads.
 
-*The best stories are still being written.*
+### [Stash](https://github.com/VaradUplenchwar/Stash)
+
+A local-first extension for saving webpages, personal texts, and resources.
 
 </div>
-
-> Projects will be added here as I build them.
 
 ---
 
